@@ -1,0 +1,20 @@
+# Arduino IDE / CLI build outputs & temporary files
+*.hex
+*.elf
+*.eep
+*.bin
+*.map
+*.lst
+build/
+.arduino/
+
+# Local private configs / backups
+*.bak
+*.local.ino
+*.local.cfg
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
