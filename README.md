@@ -151,6 +151,13 @@ Besonderheiten der FHEM-Konfiguration:
 
 ---
 
+## Hinweis zur Sicherheit & Haftung (Privates Hobby-Projekt)
+
+- **Privates Open-Source-Projekt ohne Gewährleistung:** Dieses Repository ist ein rein privates, unentgeltliches Hobby-Projekt außerhalb jeder gewerblichen Tätigkeit. Software, Schaltbeispiele und Konfigurationsvorlagen werden im Zustand „wie besehen“ (*AS IS*) ohne jegliche Gewährleistung oder Haftung (vgl. Abschnitt 5 der [CC BY-NC-SA 4.0-Lizenz](LICENSE)) bereitgestellt; Nachbau und Betrieb erfolgen auf eigene Verantwortung.
+- **Elektrosicherheit:** Arbeiten im Zählerschrank sowie der Einbau oder Anschluss von Stromzählern an Netzspannung (`230 V / 400 V`) dürfen ausschließlich durch eine qualifizierte **Elektrofachkraft** im spannungsfreien Zustand erfolgen. Der Arduino selbst wird ausschließlich an der galvanisch getrennten **S0-Kleinspannungsschnittstelle** (DIN 43864) betrieben.
+
+---
+
 ## Lizenz & Credits
 
 - **Ursprüngliches Projekt (V1.00):** [Tom Major – HB-ES-S0-CNT6](https://github.com/TomMajor/SmartHome/tree/master/HB-ES-S0-CNT6) (2019), lizenziert unter [Creative Commons BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
